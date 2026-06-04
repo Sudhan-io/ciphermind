@@ -55,6 +55,105 @@ There is a need for an intelligent platform that can securely store personal ref
 * Thought Search and Filtering
 
 ---
+## Module List
+
+### 1. User Management Module
+
+Responsible for user registration, authentication, profile management, and account security.
+
+#### Functions
+
+* User Registration
+* User Login
+* Password Encryption (BCrypt)
+* JWT Authentication
+* User Profile Management
+
+---
+
+### 2. Thought Management Module
+
+Allows users to create, update, delete, and organize personal thoughts and journal entries.
+
+#### Functions
+
+* Create Thought Entry
+* Edit Thought Entry
+* Delete Thought Entry
+* View Thought History
+* Search Thoughts
+
+---
+
+### 3. AI Analysis Module
+
+Processes user thoughts using AI models to extract insights and emotional patterns.
+
+#### Functions
+
+* Sentiment Analysis
+* Emotion Detection
+* Thought Summarization
+* Theme Extraction
+* Behavioral Pattern Recognition
+
+---
+
+### 4. Insight Generation Module
+
+Converts AI analysis results into understandable recommendations and observations.
+
+#### Functions
+
+* Personal Insights
+* Growth Recommendations
+* Pattern Identification
+* Reflection Suggestions
+
+---
+
+### 5. Analytics Module
+
+Visualizes user progress and emotional trends over time.
+
+#### Functions
+
+* Mood Trends
+* Activity Statistics
+* Reflection Frequency
+* Emotional Distribution
+* Growth Tracking
+
+---
+
+### 6. Security Module
+
+Ensures data privacy and secure access.
+
+#### Functions
+
+* Password Hashing
+* Authentication
+* Authorization
+* Secure API Access
+* Session Management
+
+---
+
+### 7. Administration Module (Future Scope)
+
+#### Functions
+
+* User Monitoring
+* System Analytics
+* Usage Reports
+* AI Model Monitoring
+
+## System Use Case Diagram
+
+The following diagram illustrates interactions between the User, AI Engine, and Administrator within the CipherMind system.
+
+![CipherMind Use Case Diagram](diagrams/use-case-diagram.png)
 
 ## System Architecture
 
