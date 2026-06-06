@@ -5,7 +5,7 @@ import com.ciphermind.ciphermind.entity.User;
 import com.ciphermind.ciphermind.service.AuthService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
-
+import com.ciphermind.ciphermind.dto.LoginRequest;
 @RestController
 @RequestMapping("/auth")
 public class AuthController {
@@ -20,4 +20,10 @@ public class AuthController {
 
         return "User Registered Successfully";
     }
+    @PostMapping("/login")
+    public String login(
+            @RequestBody LoginRequest request) {
+
+        return authService.login(request);
+}
 }
