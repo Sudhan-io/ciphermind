@@ -169,7 +169,7 @@ The following diagram illustrates interactions between the User, AI Engine, and 
 | thought_tags | Junction table used to establish a many-to-many relationship between thoughts and tags |
 
 ## ER Diagram 
-![CipherMind ER Diagram](diagrams/ER_diagram.png)
+![CipherMind ER Diagram](diagrams/ER_Diagram.png)
 
 ## System Architecture
 
