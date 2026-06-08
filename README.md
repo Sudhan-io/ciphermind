@@ -155,6 +155,20 @@ The following diagram illustrates interactions between the User, AI Engine, and 
 
 ![CipherMind Use Case Diagram](diagrams/use-case-diagram.png)
 
+## Database Table List
+
+| Table Name | Description |
+|------------|-------------|
+| users | Stores user account and authentication information |
+| thoughts | Stores journal entries, reflections, and thoughts created by users |
+| analyses | Stores AI-generated sentiment analysis and summaries |
+| insights | Stores personalized recommendations and insights generated from analyses |
+| emotions | Stores detected emotions and their intensity levels |
+| user_statistics | Stores aggregated user activity and analytics data |
+| tags | Stores categories and labels for organizing thoughts |
+| thought_tags | Junction table used to establish a many-to-many relationship between thoughts and tags |
+
+
 ## System Architecture
 
 Client Application
